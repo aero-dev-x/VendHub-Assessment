@@ -29,13 +29,10 @@ npm start
 
 ```bash
 # Match products from sample CSV files
-npm run match
+npm run match -- match
 
 # Analyze a specific product name
 npm run match analyze "Coca Cola 20oz Can"
-
-# Run with custom thresholds
-npm run match -- --threshold 90 --review-threshold 70 --verbose
 ```
 
 ## Project Structure
@@ -160,13 +157,13 @@ console.log(`Needs review: ${results.statistics.needsReview}`);
 npm run match
 
 # Custom file paths
-npm run match -- --files data/source1.csv data/source2.csv
+npm run match -- match --files data/source1.csv data/source2.csv
 
 # Custom thresholds
-npm run match -- --threshold 90 --review-threshold 70
+npm run match -- match --threshold 90 --review-threshold 70
 
 # Verbose output
-npm run match -- --verbose
+npm run match -- natch --verbose
 
 # Analyze specific product
 npm run match analyze "Coca Cola 20oz Can"
@@ -244,9 +241,6 @@ npm run match analyze "Coca Cola 20oz Can"
 ```bash
 # Run tests
 npm test
-
-# Run with coverage
-npm run test -- --coverage
 
 # Run specific test
 npm test -- --testNamePattern="ProductMatcher"
